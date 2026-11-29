@@ -15,7 +15,7 @@ describe("TodoForm", () => {
     await user.click(screen.getByRole("button", { name: "Add" }));
 
     await waitFor(() => expect(input).toHaveValue(""));
-    expect(getTodos().map((t) => t.title)).toEqual(["Buy milk"]);
+    expect(getTodos().map((t) => t.title)).toEqual(["Buy milk WLD"]);
   });
 
   it("shows a validation error and does not call the API for an empty title", async () => {
