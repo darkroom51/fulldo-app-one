@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+*.db
+*.db-journal
+.env
+.DS_Store
+
+# Playwright
+e2e/test-results/
+e2e/playwright-report/
+e2e/blob-report/
